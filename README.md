@@ -1,1 +1,1 @@
-# project_AI
+# project of ai based voice assistant
